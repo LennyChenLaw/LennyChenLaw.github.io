@@ -243,10 +243,10 @@ hide:
     </div>
 
    <div class="card"> 
-     <img class="ava" src="https://img.yt-blog.top/webp/logo.webp" /> 
+     <img class="ava" src="https://img.fgx0.cn/webp/logo.webp" /> 
      <div class="card-header"> 
       <div> 
-       <a href="https://www.yt-blog.top/" target="_blank">Fgaoxing</a> 
+       <a href="https://blog.fgx0.cn/" target="_blank">Fgaoxing</a> 
       </div> 
       <div class="info">
       一个少年的博客
